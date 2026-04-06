@@ -2,6 +2,7 @@
 - Independent learner working towards a career in life science, with a focus on rigorous self-study and technically grounded work.
 
 This GitHub collects:
+- Documentation of learning and assignments for the FastTrack Bioinformatics 2025 course at Penn State.
 - Written biochemistry and molecular biology work (including Stryer)
 - Programming projects in Python and data analysis
 - Statistical and Bayesian analysis projects
