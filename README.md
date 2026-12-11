@@ -1,15 +1,23 @@
-- 👋 Hi, I’m @cameronholt16
-- Independent learner working towards a career in life science, with a focus on rigorous self-study and technically grounded work.
+# Cameron Holt
 
-This GitHub collects:
-- Documentation of learning and assignments for the FastTrack Bioinformatics 2025 course at Penn State.
-- Written biochemistry and molecular biology work (including Stryer)
-- Programming projects in Python and data analysis
-- Statistical and Bayesian analysis projects
+Mathematics graduate working across bioinformatics, scientific computing and AI evaluation.
 
-- 📫 Email cameronholt104@gmail.com
+My interests include reproducible biological data analysis, computational cancer biology and the scientific validation of AI-generated analytical workflows.
 
-<!---
-cameronholt16/cameronholt16 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## Selected projects
+
+- **Bladder cancer research reproduction** — Independent reproduction of published computational biology research (ongoing).
+- **RNA-seq analysis** — End-to-end transcriptomic analysis, differential expression and functional enrichment.
+- **Cancer variant analysis** — Tumour–normal variant calling, comparative evaluation and investigation of potential artefacts.
+- **Phylogenetic reconstruction** — Sequence alignment, evolutionary distance estimation and phylogenetic inference.
+
+## Background
+
+- BSc Mathematics, Durham University
+- Professional experience in AI model evaluation since 2024
+- Bioinformatics study at the University of Göttingen
+- Practical molecular biology and mammalian cell culture experience
+
+Additional repositories document my coursework, independent study and development of computational methods.
+
+Contact: cameronholt104@gmail.com
